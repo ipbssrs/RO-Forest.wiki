@@ -1,6 +1,6 @@
 _
-SSRS RO1 - Forest Research Group
-Directorate of Strategic Scientific Research
-Deputy III - Coordination of Research Development
-IPB SSRS Association
-IPB University
+<br/> SSRS RO1 - Forest Research Group
+<br/> Directorate of Strategic Scientific Research
+<br/>Deputy III - Coordination of Research Development
+<br/> IPB SSRS Association
+<br/>IPB University
