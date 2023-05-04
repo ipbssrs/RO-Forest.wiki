@@ -1,7 +1,2 @@
-# Introduction
-Indonesia is 
-
-
-# Method
-## Research Location
+# I
 in Maluku Island
